@@ -1,0 +1,27 @@
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f3ece2;color:#3a2f2a}
+.page{max-width:980px;margin:24px auto;background:#f6efe5;border:1px solid #e3dacd}
+.header{display:flex;gap:24px;padding:20px 24px 8px 24px}
+.settings{flex:1;min-width:280px}
+.yearbox{width:320px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
+.settings-title{font-weight:700;color:#b85c3a;margin-bottom:8px;letter-spacing:.05em}
+.section-title{margin-top:6px;color:#7b6c61;font-weight:700;letter-spacing:.05em}
+.section-line{height:1px;border-bottom:2px dotted #d6c9b8;margin:10px 0}
+.row{display:flex;align-items:center;gap:10px;margin:6px 0}
+.row span{font-size:12px;color:#7a6f66;min-width:90px;display:inline-block}
+select,input[type=number]{padding:4px 6px;border:1px solid #d9cfc1;background:#fff}
+.year-label{color:#7b6c61;font-weight:bold;margin-bottom:2px;letter-spacing:.07em}
+.year-controls{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.year-controls .nav{border:1px solid #d9cfc1;background:#f1e7da;cursor:pointer;padding:4px 10px}
+#year{width:100px;text-align:center;font-weight:bold}
+.year-big{font-size:64px;font-weight:800;color:#3a2f2a;text-shadow:0 2px 0 rgba(0,0,0,.15)}
+.months{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:6px 24px 24px 24px}
+.month{background:#fbf7f1;border:1px solid #eadfcc;border-radius:6px;padding:8px}
+.month .mname{font-size:12px;color:#6b5f57;margin:2px 0 6px 2px;border-bottom:1px dotted #dccdba;padding-bottom:4px;letter-spacing:.08em}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);place-items:center;color:#8a817a;font-size:11px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.cell{height:24px;display:flex;align-items:center;justify-content:center;font-size:12px;border:1px solid #e7ded0;background:#fff;border-radius:4px}
+.out{background:#f8f4ef;color:#b8ada3}
+.holiday{background:#fff2cc}
+.observed{background:#e9f1ff}
+@media (max-width:900px){.months{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.header{flex-direction:column}.yearbox{width:100%}.months{grid-template-columns:1fr}}

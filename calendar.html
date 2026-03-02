@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Annual Calendar</title>
+  <link rel="stylesheet" href="calender.css">
+</head>
+<body>
+<div class="page">
+  <div class="header">
+    <div class="settings">
+      <div class="settings-title">CALENDAR SETTINGS</div>
+      <div class="row">
+        <span>WEEK START</span>
+        <select id="weekStart">
+          <option value="0">SUNDAY</option>
+          <option value="1">MONDAY</option>
+        </select>
+      </div>
+      <div class="row"><label><input type="checkbox" id="showHolidays"> SHOW HOLIDAYS</label></div>
+      <div class="row"><label><input type="checkbox" id="showObserved"> SHOW OBSERVED</label></div>
+      <div class="section-line"></div>
+      <div class="section-title">ANNUAL VIEW</div>
+    </div>
+    <div class="yearbox">
+      <div class="year-label">YEAR</div>
+      <div class="year-controls">
+        <button id="prevBtn" class="nav">&lt;</button>
+        <input id="year" type="number" value="2025" min="1900" max="2099">
+        <button id="nextBtn" class="nav">&gt;</button>
+      </div>
+      <div class="year-big" id="yearTitle">2025</div>
+    </div>
+  </div>
+  <div id="calendar" class="months"></div>
+</div>
+<script src="calender.js"></script>
+</body>
+</html>
